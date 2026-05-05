@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.bottomappbar.BottomAppBar
+        android:id="@+id/bottomAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom"
+        android:backgroundTint="#363636"
+        app:fabAlignmentMode="center"
+        app:fabCradleRoundedCornerRadius="10dp"
+        android:fitsSystemWindows="false"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_gravity="bottom"
+        android:orientation="horizontal"
+        android:weightSum="5"
+        android:elevation="8dp">
+
+        <LinearLayout
+            style="@style/NavButtonStyle"
+            android:layout_weight="1"
+            android:id="@+id/btnMenuIndex">
+            <ImageView
+                android:src="@drawable/ic_index"
+                style="@style/NavIconStyle"
+              />
+            <TextView
+                android:text="Index"
+                style="@style/NavTextStyle"
+                />
+        </LinearLayout>
+
+
+        <LinearLayout
+            style="@style/NavButtonStyle"
+            android:layout_weight="1"
+            android:id="@+id/btnMenuCalendar">
+            <ImageView
+                android:src="@drawable/ic_calendar"
+                style="@style/NavIconStyle"
+
+
+                />
+
+            <TextView
+                style="@style/NavTextStyle"
+                android:text="Calendar"
+
+                />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="19dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/fabAdd"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_add"
+                ></ImageView>
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/NavButtonStyle"
+            android:layout_weight="1"
+            android:id="@+id/btnMenufocus">
+            <ImageView
+                android:src="@drawable/ic_focus"
+                style="@style/NavIconStyle"
+                />
+            <TextView
+                android:text="Focuse"
+                style="@style/NavTextStyle" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/NavButtonStyle"
+            android:layout_weight="1"
+            android:id="@+id/btnMenuProfile">
+            <ImageView
+                android:src="@drawable/ic_profile"
+                style="@style/NavIconStyle" />
+            <TextView
+                android:text="Profile"
+                style="@style/NavTextStyle" />
+        </LinearLayout>
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

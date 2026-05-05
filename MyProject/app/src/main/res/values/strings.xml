@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MyProject</string>
+    <string name="index_section_overdue">Quá hạn (chưa xong)</string>
+    <string name="index_no_overdue">Không có task quá hạn.</string>
+    <string name="index_section_upcoming">Hôm nay &amp; sắp tới</string>
+    <string name="index_no_upcoming">Chưa có task trong khoảng này.</string>
+    <string name="index_section_completed">Đã hoàn thành</string>
+    <string name="index_no_completed">Chưa có task hoàn thành.</string>
+    <string name="calendar_swipe_hint">Vuốt ngang để xem tất cả ngày trong tháng</string>
+    <string name="calendar_prev_month">Tháng trước</string>
+    <string name="calendar_next_month">Tháng sau</string>
+    <string name="calendar_pick_date">Chọn ngày</string>
+</resources>
